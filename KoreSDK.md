@@ -56,7 +56,7 @@ chatWindow.prototype.startAutocomplete = function () {
     }
 }
 ``` 
- - Stop autocomplete after send message, add to `chatWindow.prototype.bindEvents` -> `_chatContainer.off('keydown', '.chatInputBox').on('keydown', '.chatInputBox', function (event) {` -> `if (event.keyCode === 13) {`:
+ - Stop autocomplete after send message, add to `chatWindow.prototype.bindEvents` -> `_chatContainer.off('keydown', '.chatInputBox').on('keydown', '.chatInputBox', function (event) {` -> inside this code block `if (event.keyCode === 13) {`:
 ```
 /** stop autocomplete */
 if(me.isInputAutocomplete){
