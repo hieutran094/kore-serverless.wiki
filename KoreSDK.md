@@ -1,7 +1,7 @@
 # KoreSDK note list
 
 ## 1. Add autocomplete template to input message:
-### 1.1 In web kore sdk
+### 1.1 In web koresdk
  - Open file `chatWindow.js`
  - Add new `prototype` to chatWindow object like below:
 ```
@@ -56,7 +56,7 @@ chatWindow.prototype.startAutocomplete = function () {
     }
 }
 ``` 
- - Stop autocomplete after send message, add to `chatWindow.prototype.bindEvents`:
+ - Stop autocomplete after send message, add to `chatWindow.prototype.bindEvents` -> `_chatContainer.off('keydown', '.chatInputBox').on('keydown', '.chatInputBox', function (event) {` -> `if (event.keyCode === 13) {`:
 ```
 /** stop autocomplete */
 if(me.isInputAutocomplete){
